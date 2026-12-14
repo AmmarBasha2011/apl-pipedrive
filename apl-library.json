@@ -1,0 +1,20 @@
+{
+  "name": "pipedrive",
+  "package": "pipedrive-python-lib",
+  "version": "1.0.0",
+  "title": "مكتبة pipedrive للغة APL",
+  "description": "مكتبة pipedrive للغة APL. كلمات عربية للغة APL تلف حزمة pipedrive.",
+  "entry": "pipedrive_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pipedrive-python-lib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pipedrive"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pipedrive"
+}
